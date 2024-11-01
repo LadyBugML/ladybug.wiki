@@ -1,4 +1,4 @@
-# Example Workflow
+# How to Contribute as a Developer
 
 ## Step 1: Create a Subtask under a User Story in Jira
 1. **Locate the User Story**: In Jira, find the relevant user story (e.g., "Implement Source Code Preprocessing").
