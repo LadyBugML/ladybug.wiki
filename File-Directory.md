@@ -1,6 +1,6 @@
 
 
-## Directory Structure
+## Backend Structure
 - **Root Level**:
   - Contains essential files like the README, dependency files, and configuration files that provide project setup and installation details.
 - **`app/` (Core Application)**:
