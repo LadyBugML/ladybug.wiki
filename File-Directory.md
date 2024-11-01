@@ -1,3 +1,26 @@
+## Imports and `__init__.py` in Python
+
+### What is Importing?
+Importing in Python lets you reuse code from other files (modules). Each `.py` file is a module containing functions, classes, and variables.
+
+Example:
+```python
+from math_helpers import add
+result = add(5, 3)
+```
+
+### Importing from Different Directories
+1. **Relative Imports**: `from ..utilities import math_helpers`
+2. **Modifying `sys.path`**: Temporarily add paths in code or set `PYTHONPATH` for persistent imports.
+
+### Why `__init__.py`?
+The `__init__.py` file marks a directory as a **package**:
+- Enables organized imports (`from utilities import math_helpers`)
+- May contain setup code for the package
+
+In newer Python, `__init__.py` is optional but recommended for clear project structure.
+
+
 ## Probot Structure
 
 To be done!
