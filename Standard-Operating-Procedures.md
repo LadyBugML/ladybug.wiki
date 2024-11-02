@@ -19,7 +19,8 @@
 - **Create Subdirectories and Files as Needed**: Use the pre-defined file structure and place code in the appropriate folders (e.g., add preprocessing logic to the `services/` folder).
 - **Write Modular Code**: Ensure each function or class is modular, focusing on one task to allow reusability and clear organization.
 - **Add Comments and Docstrings**: Document the purpose and usage of functions and classes, especially if they involve complex logic.
-- **Update Your Branch Consistently**: Pull in changes from branch that you've branched off. Be sure to run ```pip install -r requirements.txt``` and only install new packages after you've run the aforementioned command. Always remember to run ```pip freeze > requirements.txt``` after installing any new packages. 
+- **Update Your Branch Consistently**: Always pull in changes from branch that you've branched off before working. 
+- **Keep env ```requirements.txt``` file Up to Date**: Be sure to run ```pip install -r requirements.txt``` and only install new packages after you've run the aforementioned command. Always remember to run ```pip freeze > requirements.txt``` after installing any new packages. 
 
 ## Step 4: Testing
 - **Write Tests**: If creating new functionality, write test cases for each feature or function in the `tests/` folder.
